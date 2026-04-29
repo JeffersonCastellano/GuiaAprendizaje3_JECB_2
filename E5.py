@@ -5,6 +5,11 @@ print("╔═══════════════╗")
 print("╠   PROGRAMA 5  ╣")
 print("╚═══════════════╝")
 
+import pyfiglet
+
+titulo = pyfiglet.figlet_format("Jefferson")
+print(titulo)
+
 amount = float(input("¿Cantidad a invertir? "))
 interest = float(input("¿Interés porcentual anual? "))
 years = int(input("¿Años?"))
